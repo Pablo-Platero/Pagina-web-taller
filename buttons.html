@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="Dashboard">
+    <meta name="keyword" content="Dashboard, Bootstrap, Admin, Template, Theme, Responsive, Fluid, Retina">
+
+    <title>DASHGUM - Bootstrap Admin Template</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap.css" rel="stylesheet">
+    <!--external css-->
+    <link href="assets/font-awesome/css/font-awesome.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+        
+    <!-- Custom styles for this template -->
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/style-responsive.css" rel="stylesheet">
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+  </head>
+
+  <body>
+
+    <section id="container">
+        <!--header start-->
+        <header class="header black-bg">
+            <div class="sidebar-toggle-box">
+                <div class="fa fa-bars tooltips" data-placement="right" data-original-title="Toggle Navigation"></div>
+            </div>
+            <!--logo start-->
+            <a href="index.html" class="logo"><b>Agregar y Actualizar Servicios</b></a>
+            <!--logo end-->
+        </header>
+        <!--header end-->
+
+        <!--sidebar start-->
+        <aside>
+            <div id="sidebar" class="nav-collapse">
+                <!-- sidebar menu start-->
+                <ul class="sidebar-menu" id="nav-accordion">
+                    <li class="mt">
+                        <a href="index.html">
+                            <i class="fa fa-dashboard"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <!-- Add more menu items as needed -->
+                </ul>
+                <!-- sidebar menu end-->
+            </div>
+        </aside>
+        <!--sidebar end-->
+
+        <!--main content start-->
+        <section id="main-content">
+            <section class="wrapper">
+                <div class="row mt">
+                    <div class="col-lg-12 col-md-12 col-sm-12">
+                        <!-- Add Service Form -->
+                        <div class="showback">
+                            <h4><i ></i> Agregar o Actualizar Servicio</h4>
+                            <!-- <form id="add-service-form">  -->
+                                <div class="form-group">
+                                    <label for="serviceId">ID del servicio:</label>
+                                    <input type="text" class="form-control" id="IdServicio" name="serviceId" placeholder="Ingrese el ID del servicio">
+                                </div>
+                                <div class="form-group">
+                                    <label for="serviceName">Nombre del servicio:</label>
+                                    <input type="text" class="form-control" id="NombreServicio" name="serviceName" placeholder="Ingrese el nombre del servicio">
+                                </div>
+                                <div class="form-group">
+                                    <label for="serviceSpecialty">Id Especialidad:</label>
+                                    <input type="text" class="form-control" id="EspecialidadServicio" name="serviceSpecialty" placeholder="Ingrese el id de la especialidad">
+                                </div>
+                                <div class="form-group">
+                                    <label for="servicePrice">Precio:</label>
+                                    <input type="number" class="form-control" id="PrecioServicio" name="servicePrice" placeholder="Ingrese el precio" step="0.01">
+                                </div>
+                                <button type="submit" class="btn btn-primary" id="btnAgregarServicio">Agregar Servicio</button>
+                                <button type="submit" class="btn btn-primary" id="btnActualizarServicio">Actualizar Servicio</button>
+                            <!-- </form>  -->
+                        </div>
+
+                        <!-- Results Table -->
+                        <div class="showback mt">
+                            <h4><i class="fa fa-list" id="txtResultado"></i> Resultado</h4>
+                            <table class="table table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Nombre del servicio</th>
+                                        <th>Id Especialidad</th>
+                                        <th>Precio</th>
+                                        <th>Actualizar</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="results-table-body">
+                                    <!-- Results will be inserted here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div><!--/col-lg-12 -->
+                </div><!--/row -->
+            </section><!--/wrapper -->
+        </section><!-- /MAIN CONTENT -->
+        <!--main content end-->
+
+        <!--footer start-->
+        <footer class="site-footer">
+            <div class="text-center">
+                Lubricentro Brasilia
+                <a href="javascript:;" class="go-top">
+                    <i class="fa fa-angle-up"></i>
+                </a>
+            </div>
+        </footer>
+        <!--footer end-->
+    </section>
+
+    <!-- JS placed at the end of the document so the pages load faster -->
+    <script src="assets/js/jquery.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="/Endpoint/src/Fetch/FetchServicios/ListaParaActualizar.js"></script>
+    <script src="/Endpoint/src/Fetch/FetchServicios/AgregarServicios.js"></script>
+    <script src="/Endpoint/src/Fetch/FetchServicios/ActualizarServicios.js"></script>
+  </body>
+</html>

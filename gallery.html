@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="Dashboard">
+    <meta name="keyword" content="Dashboard, Bootstrap, Admin, Template, Theme, Responsive, Fluid, Retina">
+
+    <title>DASHGUM - Bootstrap Admin Template</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap.css" rel="stylesheet">
+    <!--external css-->
+    <link href="assets/font-awesome/css/font-awesome.css" rel="stylesheet" />
+    <link href="assets/js/fancybox/jquery.fancybox.css" rel="stylesheet" />
+    <!-- Custom styles for this template -->
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/style-responsive.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <script src="assets/js/jquery.js"></script>
+
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+  </head>
+
+  <body>
+
+    <section id="container">
+        <!--header start-->
+        <header class="header black-bg">
+            <div class="sidebar-toggle-box">
+                <div class="fa fa-bars tooltips" data-placement="right" data-original-title="Toggle Navigation"></div>
+            </div>
+            <!--logo start-->
+            <a href="index.html" class="logo"><b>Agregar y Actualizar Vehículo</b></a>
+            <!--logo end-->
+        </header>
+        <!--header end-->
+    
+        <!--sidebar start-->
+        <aside>
+            <div id="sidebar" class="nav-collapse">
+                <!-- sidebar menu start-->
+                <ul class="sidebar-menu" id="nav-accordion">
+                    <li class="mt">
+                        <a href="index.html">
+                            <i class="fa fa-dashboard"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                   
+                    <!-- Add more menu items as needed -->
+                </ul>
+                <!-- sidebar menu end-->
+            </div>
+        </aside>
+        <!--sidebar end-->
+    
+        <!--main content start-->
+        <section id="main-content">
+            <section class="wrapper">
+                <div class="row mt">
+                    <div class="col-lg-12 col-md-12 col-sm-12">
+                        <!-- Add Vehicle Form -->
+                        <div class="showback">
+                            <h4><i></i> Agregar o Actualizar Vehiculo</h4>
+                            <!-- <form id="add-vehicle-form"> -->
+                                <div class="form-group">
+                                    <label for="vehiclePlate">Placa:</label>
+                                    <input type="text" class="form-control" id="Placa" name="vehiclePlate" placeholder="Ingrese la placa del vehículo" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="vehicleModel">Modelo:</label>
+                                    <input type="text" class="form-control" id="Modelo" name="vehicleModel" placeholder="Ingrese el modelo del vehículo" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="vehicleColor">Color:</label>
+                                    <input type="text" class="form-control" id="Color" name="vehicleColor" placeholder="Ingrese el color del vehículo" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="vehicleWheels">Ruedas:</label>
+                                    <input type="number" class="form-control" id="Ruedas" name="vehicleWheels" placeholder="Ingrese el número de ruedas" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="vehicleFuel">Combustible:</label>
+                                    <input type="text" class="form-control" id="Combustible" name="vehicleFuel" placeholder="Ingrese el tipo de combustible" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="vehicleCilindraje">Cilindraje:</label>
+                                    <input type="text" class="form-control" id="Cilindraje" name="vehicleCilindraje" placeholder="Ingrese el cilindraje" step="0.01" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="clientId">Cédula del Cliente:</label>
+                                    <input type="text" class="form-control" id="clientId" name="clientId" placeholder="Ingrese la cédula del cliente" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary" id="btnAgregarVehiculo">Agregar Vehículo</button>
+                                <button type="submit" class="btn btn-primary" id="btnActualizarVehiculo">Actualizar Vehículo</button>
+                            <!-- </form> -->
+                        </div>
+    
+                        <!-- Results Table -->
+                        <div class="showback mt">
+                            <h4><i class="fa fa-list" id="txtResultado"></i> Resultado</h4>
+                            <table class="table table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>Placa</th>
+                                        <th>Modelo</th>
+                                        <th>Color</th>
+                                        <th>Ruedas</th>
+                                        <th>Combustible</th>
+                                        <th>Cilindraje</th>
+                                        <th>Cédula Cliente</th>
+                                        <th>Actualizar</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="results-table-body">
+                                    <!-- Results will be inserted here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div><!--/col-lg-12 -->
+                </div><!--/row -->
+            </section><!--/wrapper -->
+        </section><!-- /MAIN CONTENT -->
+        <!--main content end-->
+    
+        <!--footer start-->
+        <footer class="site-footer">
+            <div class="text-center">
+                Lubricentro Brasilia
+                <a href="javascript:;" class="go-top">
+                    <i class="fa fa-angle-up"></i>
+                </a>
+            </div>
+        </footer>
+        <!--footer end-->
+    </section>
+    
+    <!-- JS placed at the end of the document so the pages load faster -->
+    <script src="assets/js/jquery.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="/Endpoint/src/Fetch/FetchVehiculos/AgregarVehiculo.js"></script>
+    <script src="/Endpoint/src/Fetch/FetchVehiculos/ListaParaActualizar.js"></script>
+    <script src="/Endpoint/src/Fetch/FetchVehiculos/ActualizarVehiculos.js"></script>
+  </body>
+</html>
